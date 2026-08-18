@@ -55,7 +55,7 @@ UNETLoader -> LoRA / 注意力补丁 -> MiniMax H3 Spectrum Patch -> MiniMax H3 
 ## 运行时日志
 当 verbose=true 时，成功运行会同时打印真实步骤和预测步骤：
 
-text
+日志说明:
 [MiniMax H3 Spectrum] real step 1/8 (residual, t=..., sigma=...)
 [MiniMax H3 Spectrum] forecast step 4/8 (residual, t=..., sigma=...)
 [MiniMax H3 Spectrum] completed: real=5 forecast=3 total=8 ...
