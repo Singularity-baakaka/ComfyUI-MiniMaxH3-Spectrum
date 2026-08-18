@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-minimaxh3-spectrum"
+description = "Training-free Chebyshev feature forecasting for MiniMax H3 in ComfyUI"
+version = "0.1.0"
+license = { text = "GPL-3.0-or-later" }
+requires-python = ">=3.10"
+
+[project.urls]
+Repository = "https://github.com/Singularity-baakaka/ComfyUI-MiniMaxH3-Spectrum"
+
+[tool.comfy]
+PublisherId = "Singularity-baakaka"
+DisplayName = "MiniMax H3 Spectrum"
+Icon = ""
